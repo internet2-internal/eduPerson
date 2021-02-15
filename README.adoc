@@ -38,9 +38,9 @@ step 1: create repo
 step 2: create the dictionary
 step 3: copy eP, SCHAC, voPerson,...
 
-(TAP, REFEDS) Attribute dictionary;
+{TAP, REFEDS} Attribute dictionary;
 
-start w eduPerson attrs, then SCHAC, then voPerson
+start w eduPerson attrs, then voPerson, then SCHAC
 
 map each attr. to an attr. dictionary definition.
 
