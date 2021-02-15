@@ -1,0 +1,21 @@
+# eduPerson
+eduPerson data model, representations and protocols
+
+- - -
+_2021-02-15 09:00 BennO and eduPerson refactoring into data model and protocol documents_
+
+https://github.internet2.edu/benno/core-schema/blob/draft/attribute-dictionary.adoc <= TAP Terminology for Schema +
+
+* eduPerson "*schema*", "*data model*", "*specification*""...?
+
+** Use TAP Attribute Dictionary as a model?
+
+* eduPerson LDIF *representation*, OpenLDAP variant
+
+* eduPerson LDIF *representation*, 389 Directory variant...
+
+* eduPerson RFC 4512 representation (see RFC 4512, sections 4.1.1, 4.1.2)
+
+* eduPerson in the LDAP *protocol* (see RFC 4511, Appendix B, "Complete ASN.1 Definition")
+
+[AI: BennO] https://github.internet2.edu/internet2/core-schema <= rename repo from 'core-schema' to 'tap-schema'?
