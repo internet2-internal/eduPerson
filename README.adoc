@@ -57,15 +57,17 @@ if Attr Dict includes is representations RFC4512, LDIF, JSON, YAML, SAML, OIDC
 
 All docs managed by the Schema Editorial Board
 
-REFEDS Attr. Dictionary +
-I +
+*REFEDS Attr. Dictionary* +
+ I +
 V +
 Representations: JSON, XML, LDIF, 4512, YAML
 
-Profiles: eduPerson +
-             I +
-             V +
-Protocols: LDAP, SAML, OIDC
+Profiles
+
+*eduPerson*
+             
+             
+*Protocols*: LDAP, SAML, OIDC
 
 ```
 Benn Oshrin to Everyone (09:19)
