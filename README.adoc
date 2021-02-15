@@ -31,7 +31,7 @@ https://github.internet2.edu/benno/core-schema/blob/draft/attribute-dictionary.a
 
 * eduPerson in the LDAP *protocol* (see RFC 4511, Appendix B, "Complete ASN.1 Definition")
 
-[AI: BennO] https://github.internet2.edu/internet2/core-schema <= rename repo from 'core-schema' to 'tap-schema'?
+[AI: BennO] https://github.internet2.edu/internet2/core-schema <= rename repo from 'core-schema' to '?-schema'?
 
 "Refeds Attribute Dictionary"
 step 1: create repo
@@ -55,15 +55,17 @@ finally protocol docs
 
 if Attr Dict includes is representations RFC4512, LDIF, JSON, YAML, SAML, OIDC
 
-All docs managed by the Schema Editorial Board.
-REFEDS Attr. Dictionary
-i
-v
-Representations: JSON, XML, 4512, YAML,
-Profiles: eduPerson
-             I
-             v
-Protocols: LDAP,
+All docs managed by the Schema Editorial Board
+
+REFEDS Attr. Dictionary +
+I +
+V +
+Representations: JSON, XML, LDIF, 4512, YAML
+
+Profiles: eduPerson +
+             I +
+             V +
+Protocols: LDAP, SAML, OIDC
 
 ```
 Benn Oshrin to Everyone (09:19)
