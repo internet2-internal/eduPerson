@@ -1,6 +1,6 @@
 eduPerson data model, representations and protocols
 ===================================================
-:Date:     December 2020
+:Date:     February 2021
 :Revision: v1.0.0
 
 {revision} {date}
