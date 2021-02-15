@@ -65,9 +65,15 @@ Representations: JSON, XML, LDIF, 4512, YAML
 Profiles
 
 *eduPerson*
+
+*voPerson*
              
              
-*Protocols*: LDAP, SAML, OIDC
+Protocols: 
+
+*LDAP*,
+*SAML*, 
+*OIDC*
 
 ```
 Benn Oshrin to Everyone (09:19)
