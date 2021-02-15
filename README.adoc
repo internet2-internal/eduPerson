@@ -11,7 +11,7 @@ University Corporation for Advanced Internet Development, Inc.
 - - -
 _2021-02-15 09:00 BennO and eduPerson refactoring into data model and protocol documents_
 
-[next] resolve dog-ear comments in https://docs.google.com/spreadsheets/d/1aPqXAWOVXTzOmYYuxHhps4Q6bGsF8Vr5FjlpHC54yWA/edit?ts=602a9c0c#gid=0
+[next] resolve dog-ear comments in https://docs.google.com/spreadsheets/d/1aPqXAWOVXTzOmYYuxHhps4Q6bGsF8Vr5FjlpHC54yWA/edit?ts=602a9c0c#gid=0 +
 [next] dissect eP(202001), reconstitute as profile
 
 
